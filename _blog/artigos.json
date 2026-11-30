@@ -144,5 +144,28 @@
         "data": "2026-11-10"
       }
     ]
+  },
+  {
+    "slug": "pix-em-2027-o-que-o-banco-central-prepara-para-quem-vende",
+    "titulo": "Pix em 2027: o que o Banco Central prepara para quem vende",
+    "resumo": "O Banco Central apresentou as novidades do Pix para 2027: devolução de Pix enviado por engano, alerta de fraude e Pix Automático melhor. Veja o que muda.",
+    "tag": "Notícias",
+    "data": "2026-11-30",
+    "ilustracao": "pagamento",
+    "corpo": "<p>Em 26 de novembro, o Banco Central apresentou o que prepara para o Pix em 2027. A agenda inclui uma ferramenta para devolver dinheiro enviado por engano, um alerta de fraude para cada transferência e melhorias no Pix Automático, que serve para cobrar mensalidades. Nada disso tem data ainda, mas vale entender o que vem por aí.</p>\n<h2>O que o Banco Central anunciou</h2>\n<p>As novidades foram apresentadas na 29ª reunião do Fórum Pix, o grupo que reúne o Banco Central, bancos e outras empresas do sistema. Segundo a Agência Brasil, os principais pontos são estes:</p>\n<ul>\n<li><strong>Devolução de Pix enviado por engano.</strong> O Banco Central quer criar uma ferramenta para o próprio pagador recuperar o dinheiro que mandou para a pessoa errada. Ainda não explicou como vai funcionar nem quando fica pronta.</li>\n<li><strong>Alerta de fraude em cada transferência.</strong> O Banco Central vai calcular, na hora, a chance de cada Pix ser golpe. Os bancos vão receber essa informação para decidir se aprovam ou recusam a transferência. Segundo o Tribuna Ribeirão, o alerta não substitui a análise que cada banco já faz.</li>\n<li><strong>Pix Automático melhor.</strong> É a modalidade em que o cliente autoriza uma vez e as cobranças seguintes caem sozinhas, nas datas combinadas, como mensalidades e assinaturas. O Banco Central quer que mais cobranças deem certo e que surjam novos jeitos de cobrar.</li>\n<li><strong>Filtro para mensagens ofensivas.</strong> Quem recebe Pix com ameaça ou ofensa no campo de descrição vai poder esconder essas mensagens no aplicativo do banco.</li>\n</ul>\n<p>O próprio Banco Central avisou que as medidas ainda dependem de etapas de desenvolvimento e regras. Por isso, não estarão necessariamente disponíveis no começo de 2027.</p>\n<h2>Por que isso importa para quem tem um pequeno negócio</h2>\n<p>A devolução por engano mexe direto com o comércio. Hoje, o Mecanismo Especial de Devolução, o MED, só vale para golpe, fraude e algumas falhas. Quando o cliente manda o Pix para a pessoa errada, ele depende de quem recebeu querer devolver. O caminho certo para devolver, segundo o Tribuna Ribeirão, é usar a função de devolução que fica dentro da própria transação, no aplicativo do banco.</p>\n<p>Isso também é a defesa contra um golpe conhecido: o falso cliente que diz que pagou errado e pede o dinheiro de volta numa chave diferente. Falamos dele no artigo sobre o <a href=\"/blog/golpe-do-falso-pix-como-o-comerciante-se-protege\">golpe do falso Pix</a>.</p>\n<p>Já o Pix Automático interessa a quem vive de cliente fixo: barbearia com plano mensal, academia, escola, escritório que cobra mensalidade. Com ele, o cliente não precisa lembrar de pagar todo mês, e você não precisa ficar cobrando.</p>\n<p>E o alerta de fraude, quando chegar, deve dar mais uma camada de proteção contra golpes que usam o Pix.</p>\n<h2>O que fazer agora</h2>\n<ul>\n<li><strong>Combine com a equipe como devolver um Pix.</strong> Sempre pela função de devolução da própria transação, nunca com um Pix novo para uma chave que a pessoa informar.</li>\n<li><strong>Se você cobra mensalidade, pergunte ao seu banco sobre o Pix Automático.</strong> Veja se ele já oferece a cobrança recorrente para a sua conta e quanto custa.</li>\n<li><strong>Desconfie de mensagens sobre \"novas regras do Pix\".</strong> O Banco Central ainda não deu data para essas mudanças. Se alguém pedir que você faça algo por causa delas, confira no aplicativo do seu banco antes.</li>\n<li><strong>Fique de olho nas datas.</strong> Quando cada ferramenta ganhar prazo, vale rever como sua loja recebe e devolve pagamentos.</li>\n<li><strong>Se as mensalidades já são parte do seu negócio,</strong> pense em ligar a cobrança ao seu sistema de controle. É o tipo de trabalho que fazemos em <a href=\"/integracoes\">integrações</a>.</li>\n</ul>\n<h2>Resumindo</h2>\n<p>O Pix vai ganhar em 2027 uma forma de recuperar dinheiro enviado por engano, um alerta de fraude para cada transferência e um Pix Automático melhor para cobrar mensalidades. Ainda não há datas. Enquanto isso, devolva sempre pela própria transação e veja se a cobrança automática faz sentido para o seu negócio.</p>",
+    "fontes": [
+      {
+        "titulo": "Pix terá novas regras de segurança e melhorias em 2027",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pix-tera-novas-regras-de-seguranca-e-melhorias-em-2027",
+        "data": "2026-11-26"
+      },
+      {
+        "titulo": "BC prepara mudanças no Pix para 2027",
+        "veiculo": "Tribuna Ribeirão",
+        "url": "https://www.tribunaribeirao.com.br/bc-prepara-mudancas-no-pix-para-2027/",
+        "data": "2026-11-29"
+      }
+    ]
   }
 ]
