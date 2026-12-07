@@ -144,5 +144,28 @@
         "data": "2026-11-10"
       }
     ]
+  },
+  {
+    "slug": "golpes-de-natal-no-whatsapp-proteja-sua-loja-e-seus-clientes",
+    "titulo": "Golpes de Natal no WhatsApp: proteja sua loja e seus clientes",
+    "resumo": "Falsas promoções com marcas famosas e contas clonadas voltaram no fim de ano. Veja como proteger o WhatsApp da sua loja e avisar seus clientes.",
+    "tag": "Notícias",
+    "data": "2026-12-07",
+    "ilustracao": "conversa",
+    "corpo": "<p>Com o Natal e o pagamento do décimo terceiro, os golpes pelo WhatsApp voltaram com força. Em 3 de dezembro, o ABC Repórter mostrou falsas promoções usando os nomes de Coca-Cola, Bauducco e Cacau Show. Para quem vende pelo WhatsApp, o fim de ano pede cuidado com a conta da loja e com os clientes.</p>\n<h2>O que está acontecendo</h2>\n<p>O golpe mais comentado da vez promete presentes de Natal de marcas famosas: R$ 300 da Coca-Cola, cestas da Bauducco, caixas de chocolate da Cacau Show. As marcas são usadas sem autorização.</p>\n<p>Segundo o ABC Repórter, a mensagem costuma chegar por amigos, parentes ou grupos. O link leva a uma página que imita a marca, pede respostas, cadastro e que a pessoa compartilhe a promoção. Em alguns casos, pede pagamento. \"Quando uma promoção chega pelo WhatsApp de alguém que conhecemos, naturalmente desconfiamos menos\", explicou Daniel Parra, especialista em segurança digital ouvido pelo jornal.</p>\n<p>Outro golpe comum no fim de ano é o do WhatsApp clonado ou do número novo. Alguém se passa por um conhecido e pede um Pix urgente. Em guia publicado em 5 de dezembro, O Imparcial reuniu as orientações da Febraban, a federação dos bancos, para esse caso:</p>\n<ul>\n<li>ativar a <strong>confirmação em duas etapas</strong> no WhatsApp, uma senha extra que o aplicativo pede ao ser instalado em outro celular;</li>\n<li>nunca passar a ninguém o código de segurança que chega por SMS;</li>\n<li>antes de transferir, confirmar com uma ligação ou chamada de vídeo para o número que você já tinha salvo.</li>\n</ul>\n<h2>Por que isso importa para quem tem um pequeno negócio</h2>\n<p>O WhatsApp é o balcão de muita loja. Se o número da empresa for clonado, o golpista conversa com os seus clientes usando o nome e a foto da sua loja. O prejuízo vai além do dinheiro: é a confiança que se perde.</p>\n<p>E os golpistas imitam marcas conhecidas porque isso funciona. O Imparcial lembra que sites e perfis falsos copiam a aparência de lojas e anunciam produtos muito abaixo do preço, muitas vezes aceitando só Pix, para um recebedor com outro nome.</p>\n<p>Em dezembro, com mais pedidos chegando pelo WhatsApp, a pressa joga a favor do golpista. Uma mensagem pedindo o código \"só para confirmar o pedido\" pode passar sem ninguém perceber.</p>\n<h2>O que fazer agora</h2>\n<ul>\n<li><strong>Ative a confirmação em duas etapas no WhatsApp da loja.</strong> Fica nas configurações da conta. Guarde a senha num lugar seguro e combine quem pode saber dela.</li>\n<li><strong>Combine com a equipe: código de SMS não se passa para ninguém.</strong> Nem para quem diz ser cliente, fornecedor, banco ou o próprio WhatsApp.</li>\n<li><strong>Diga aos clientes quais são os seus canais oficiais.</strong> Um aviso no status ou nos destaques do Instagram, com o número da loja e o nome que aparece no Pix, ajuda o cliente a desconfiar de cópias.</li>\n<li><strong>Não repasse promoções que você não confirmou.</strong> Nem nos grupos de clientes. Na dúvida, confira no site oficial da marca.</li>\n<li><strong>Pedido de Pix urgente de conhecido? Ligue antes.</strong> Use o número que você já tinha salvo, não o que mandou a mensagem.</li>\n<li><strong>Se cair num golpe, aja rápido.</strong> Procure o banco, peça a devolução pelo MED, o Mecanismo Especial de Devolução do Pix, e registre um boletim de ocorrência.</li>\n</ul>\n<h2>Resumindo</h2>\n<p>No Natal, os golpes chegam pelo WhatsApp usando marcas famosas e contas clonadas. Proteja o número da loja com a confirmação em duas etapas, não passe códigos para ninguém e deixe claro para os clientes quais são os seus canais oficiais.</p>",
+    "fontes": [
+      {
+        "titulo": "Golpe de Natal pelo WhatsApp: cuidado com falsas promoções",
+        "veiculo": "ABC Repórter",
+        "url": "https://abcreporter.com.br/2026/12/03/golpe-de-natal-pelo-whatsapp/",
+        "data": "2026-12-03"
+      },
+      {
+        "titulo": "Como evitar o golpe do Pix nas compras de fim de ano",
+        "veiculo": "O Imparcial",
+        "url": "https://oimparcial.com.br/economia/2026/12/como-evitar-o-golpe-do-pix-nas-compras-de-fim-de-ano/",
+        "data": "2026-12-05"
+      }
+    ]
   }
 ]
