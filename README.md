@@ -16,15 +16,15 @@ Sites, lojas virtuais, sistemas de gestão e automações sob medida, do mercadi
 | `/loja-virtual` | `loja-virtual.html` | Redireciona para o site da Lojinha Pronta (lojinhapronta.vercel.app) |
 | `/sistema-para-mercadinho` | `sistema-para-mercadinho.html` | Sistema de gestão para comércio |
 | `/sistema-para-laboratorio` | `sistema-para-laboratorio.html` | Redireciona para o site do ForLabs (www.forlabs.com.br) |
-| `/sistema-para-condominio` | `sistema-para-condominio.html` | ForCondom (em breve), economia do condomínio |
-| `/sistema-para-barbearia` | `sistema-para-barbearia.html` | ForBarber (em breve), agendamento para barbearias |
-| `/cardapio-digital` | `cardapio-digital.html` | Pratuca (em breve), cardápio digital com pedido no WhatsApp |
+| `/sistema-para-condominio` | `sistema-para-condominio.html` | Redireciona para `/produtos` (ForCondom saiu do catálogo) |
+| `/sistema-para-barbearia` | `sistema-para-barbearia.html` | Redireciona para `/produtos` (ForBarber saiu do catálogo) |
+| `/cardapio-digital` | `cardapio-digital.html` | Redireciona para `/produtos` (Pratuca saiu do catálogo) |
 | `/automacoes` | `automacoes.html` | Automação de processos |
 | `/integracoes` | `integracoes.html` | Integração de sistemas |
 | `/paineis` | `paineis.html` | Painéis de gestão |
 | `/consultoria` | `consultoria.html` | Consultoria em tecnologia |
 | `/sobre` | `sobre.html` | Sobre a MovCode: como trabalhamos, produtos e segurança |
-| `/produtos` | `produtos.html` | Os cinco produtos da MovCode (ForLabs, Lojinha Pronta, ForCondom, ForBarber e Pratuca), cada um com a identidade do próprio site e uma demonstração do que faz |
+| `/produtos` | `produtos.html` | Os produtos da MovCode (ForLabs e Lojinha Pronta), cada um com a identidade do próprio site e uma demonstração do que faz |
 | `/sua-pagina` | `sua-pagina.html` | Prévia editável da página do negócio (não indexada) |
 | `/blog/` | `blog/index.html` | Índice do blog |
 | `/blog/<artigo>` | `blog/<artigo>.html` | Artigos do blog: os guias e as notícias da semana (gerados por `_blog/gerar.py`) |
