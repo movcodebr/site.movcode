@@ -77,7 +77,12 @@
     </url>
     <url>
         <loc>https://movcode.com.br/blog/</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-07</lastmod>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://movcode.com.br/blog/golpes-de-natal-no-whatsapp-proteja-sua-loja-e-seus-clientes</loc>
+        <lastmod>2026-12-07</lastmod>
         <priority>0.6</priority>
     </url>
     <url>
