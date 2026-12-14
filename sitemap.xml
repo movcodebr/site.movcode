@@ -77,7 +77,12 @@
     </url>
     <url>
         <loc>https://movcode.com.br/blog/</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-14</lastmod>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://movcode.com.br/blog/cbs-comeca-em-janeiro-o-que-o-pequeno-negocio-precisa-saber</loc>
+        <lastmod>2026-12-14</lastmod>
         <priority>0.6</priority>
     </url>
     <url>
