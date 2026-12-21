@@ -77,7 +77,12 @@
     </url>
     <url>
         <loc>https://movcode.com.br/blog/</loc>
-        <lastmod>2026-11-16</lastmod>
+        <lastmod>2026-12-21</lastmod>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://movcode.com.br/blog/troca-de-presentes-apos-o-natal-o-que-a-sua-loja-precisa-cumprir</loc>
+        <lastmod>2026-12-21</lastmod>
         <priority>0.6</priority>
     </url>
     <url>
