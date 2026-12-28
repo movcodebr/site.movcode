@@ -144,5 +144,34 @@
         "data": "2026-11-10"
       }
     ]
+  },
+  {
+    "slug": "pix-nao-vai-ser-taxado-em-2027-o-que-a-receita-esclareceu",
+    "titulo": "Pix não vai ser taxado em 2027: o que a Receita esclareceu",
+    "resumo": "Voltou a circular o boato de que o Pix terá imposto em 2027. A Receita Federal negou. Veja o que muda de verdade e como se proteger dos golpes que usam a mentira.",
+    "tag": "Notícias",
+    "data": "2026-12-28",
+    "ilustracao": "pagamento",
+    "corpo": "<p>Nas últimas semanas, voltou a circular nas redes sociais a mensagem de que o Pix vai ser taxado em 2027. É falso. Em 11 de dezembro, a Receita Federal negou o boato em nota enviada à Exame, e em 24 de dezembro voltou a desmenti-lo, segundo o portal WSCOM.</p>\n<h2>O que a Receita disse</h2>\n<p>O boato mistura duas coisas da reforma tributária que são verdadeiras com uma que não é. É verdade que um imposto novo, a CBS, começa a valer em 1º de janeiro de 2027, no lugar do PIS e da Cofins. Também é verdade que vem aí um sistema chamado <em>split payment</em>. O que não é verdade é que o Pix vai ganhar uma taxa.</p>\n<p>Segundo a Receita, a reforma não cria imposto sobre movimentação financeira e não prevê tarifa para quem faz ou recebe um Pix. Em janeiro de 2026, o próprio órgão já tinha lembrado que <strong>a Constituição proíbe tributar movimentações financeiras</strong>.</p>\n<p>E o split payment? Em português, seria algo como \"pagamento dividido\". Na hora de uma venda, o sistema separa automaticamente a parte do imposto e manda direto para o governo. Segundo a nota da Receita, ele \"não cria impostos, não aumenta a carga tributária\" e serve só para automatizar o recolhimento dos tributos que já existem na venda de produtos e serviços. A Receita também afirmou que \"a tributação sobre o consumo independe da forma de pagamento\": o imposto da venda é o mesmo no Pix, no cartão ou no dinheiro.</p>\n<p>O calendário também desmente o boato. Segundo a Exame, o split payment não começa junto com a CBS. Em 2027, ele será opcional e gradual, começando pelas operações entre empresas. A primeira fase, prevista para o segundo semestre de 2027, não alcança as vendas a pessoas físicas nem os pagamentos com cartão.</p>\n<p>Não é a primeira vez. No começo de 2025, uma regra da Receita sobre o acompanhamento de transferências foi distorcida nas redes como se fosse uma taxa sobre o Pix. A regra acabou revogada.</p>\n<h2>Por que importa para quem tem um pequeno negócio</h2>\n<p>Um boato desses pode fazer o cliente ter medo de pagar com Pix, ou fazer o próprio comerciante mudar o jeito de cobrar sem motivo.</p>\n<p>O risco maior, porém, é o golpe. A Receita alerta que, sempre que uma mentira dessas se espalha, criminosos aproveitam para mandar anúncios e mensagens falsas, pelas redes sociais, por telefone e pelo WhatsApp, para pressionar as vítimas.</p>\n<h2>O que fazer agora</h2>\n<ul>\n<li><strong>Continue aceitando Pix normalmente.</strong> Não existe taxa nova por receber ou fazer Pix.</li>\n<li><strong>Tenha uma resposta pronta para o cliente:</strong> \"O Pix não vai ser taxado. A Receita Federal desmentiu.\"</li>\n<li><strong>Não pague nada para \"regularizar\" o Pix.</strong> Desconfie de mensagens, links, boletos e QR codes que falem em taxa do Pix.</li>\n<li><strong>Confira nos canais oficiais.</strong> Notícia sobre imposto se confirma no site da Receita Federal (gov.br/receitafederal), não em vídeo ou corrente de WhatsApp.</li>\n<li><strong>Avise a sua equipe.</strong> Quem atende o caixa e o WhatsApp da loja deve saber que é boato e que pedido de pagamento \"do governo\" por mensagem é sinal de golpe.</li>\n<li><strong>Se você vende para outras empresas,</strong> converse com o seu contador sobre a CBS e sobre quando o split payment pode chegar às suas vendas.</li>\n</ul>\n<h2>Resumindo</h2>\n<p>O Pix não vai ser taxado em 2027. A Constituição proíbe imposto sobre movimentação financeira, e o split payment só muda a forma de recolher os impostos que já existem nas vendas. Em 2027 ele será opcional e começa pelas vendas entre empresas. Continue usando o Pix e desconfie de qualquer mensagem que cobre uma \"taxa do Pix\".</p>",
+    "fontes": [
+      {
+        "titulo": "Pix vai ser taxado em 2027? Receita nega e explica de onde veio o boato",
+        "veiculo": "Exame",
+        "url": "https://exame.com/invest/minhas-financas/pix-vai-ser-taxado-em-2027-receita-nega-e-explica-de-onde-veio-o-boato/",
+        "data": "2026-12-11"
+      },
+      {
+        "titulo": "É falso que o Pix será taxado com a Reforma Tributária em 2027, esclarece Receita Federal",
+        "veiculo": "WSCOM",
+        "url": "https://wscom.com.br/noticias/2026/12/24/e-falso-que-o-pix-sera-taxado-com-a-reforma-tributaria-em-2027-esclarece-receita-federal/",
+        "data": "2026-12-24"
+      },
+      {
+        "titulo": "Receita Federal orienta a população sobre fake news envolvendo PIX e tributação",
+        "veiculo": "Receita Federal",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/janeiro/receita-federal-orienta-a-populacao-sobre-fake-news-envolvendo-pix-e-tributacao",
+        "data": "2026-01-14"
+      }
+    ]
   }
 ]
